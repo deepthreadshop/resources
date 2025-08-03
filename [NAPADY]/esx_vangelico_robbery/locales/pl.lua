@@ -1,0 +1,44 @@
+Locales['pl'] = {
+	['shop_robbery'] = 'napad Na Sklep',
+	['press_to_rob'] = 'Wciśnij ~INPUT_CONTEXT~ aby ~o~napaść~s~ na ~b~%s~s~',
+	['robbery_timer'] = 'napad na sklep: ~r~%s~s~ sekund do końca',
+	['recently_robbed'] = 'ten sklep niedawno został obrabowany. Proszę poczekać ~y~%s~s~ sekund przed kolejnym napadem',
+	['rob_in_prog'] = '~r~napad w toku w ~b~%s~s~',
+	['started_to_rob'] = 'rozpoczałeś/aś napad ~y~%s~s~',
+	['alarm_triggered'] = 'alarm został włączony',
+	['robbery_complete'] = '~r~Napad udany~s~, ~o~obrabowałeś/aś~s~ ~g~$%s~s~',
+	['robbery_complete_at'] = '~r~Napad udany w ~y~%s~s~',
+	['robbery_cancelled'] = 'napad został anulowany!',
+	['robbery_cancelled_at'] = '~r~Napad w ~b~%s~s~ został anulowany!',
+	['min_police'] = 'minimalnie musi być ~b~%s policjantów~s~ w mieście aby obrabować.',
+	['robbery_already'] = '~r~Napad jest już w toku.',
+	['no_threat'] = 'nie tworzysz zagrożenia dla tego sklepu',
+	['press_to_sell_jewels'] = 'Naciśnij ~INPUT_CONTEXT~ aby sprzedać klejnoty', -- Klawisz E
+    ['selling_jewels']      = 'Sprzedajesz klejnoty...',
+    ['sell_cancelled']      = 'Sprzedaż anulowana.',
+    ['cannot_sell_now']     = 'Nie możesz teraz sprzedać klejnotów.', -- Nowy komunikat
+    -- ... upewnij się, że masz też inne potrzebne, np.:
+    ['copsforsell']         = 'Potrzeba ',
+    ['copsforsell2']        = ' policjantów do sprzedaży!',
+    ['notenoughgold']       = 'Nie masz wystarczającej ilości klejnotów!',
+    ['press_to_rob']        = 'Naciśnij ~INPUT_CONTEXT~ aby okraść', -- Domyślnie E
+    ['smash_case']          = 'Rozbite witryny',
+    ['press_to_collect']    = 'Naciśnij ~INPUT_CONTEXT~ aby zebrać', -- Domyślnie E
+    ['collectinprogress']   = 'Zbieranie w toku...',
+    ['need_bag']            = 'Potrzebujesz torby!',
+    ['min_two_police']      = 'Potrzeba min. ',
+    ['min_two_police2']     = ' policjantów do napadu!',
+    ['shop_robbery']        = 'Napad na sklep z biżuterią',
+    ['robbery_cancelled']   = 'Napad anulowany!',
+    ['robbery_complete']    = 'Napad zakończony!',
+    ['rob_in_prog']         = 'Napad w toku w ',
+    ['started_to_rob']      = 'Rozpocząłeś napad na ',
+    ['do_not_move']         = '! Nie ruszaj się!',
+    ['alarm_triggered']     = 'Włączono alarm!',
+    ['hold_pos']            = 'Utrzymaj pozycję!',
+    ['already_robbed']      = 'Sklep już został okradziony. Poczekaj ',
+    ['seconds']             = ' sekund!',
+    ['robbery_already']     = 'Napad jest już w toku!',
+    ['lester']              = 'Skontaktuj się z Lesterem, aby sprzedać łup.'
+}
+

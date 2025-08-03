@@ -1,0 +1,2 @@
+INSERT INTO `items` (`name`, `label`, `rare`, `can_remove`) VALUES ('rope', 'Rope', 0, 1);
+INSERT INTO `items` (`id`, `name`, `label`, `limit`, `rare`, `can_remove`) VALUES (NULL, 'handcuffs', 'handcuffs', -1, 0, 1);
